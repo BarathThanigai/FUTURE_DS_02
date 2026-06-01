@@ -66,7 +66,7 @@ The project uses telecom customer data with key attributes:
 
 ```
 
-Customer_Retention_and_Churn_Analysis/
+FUTURE_DS_02_Customer_Retention_and_Churn_Analysis/
 ├── README.md
 ├── Customer_Retention_Churn_Analysis.pbix
 ├── Customer_Retention_Churn_Analysis.pdf
@@ -79,8 +79,7 @@ Customer_Retention_and_Churn_Analysis/
 ├── Dashboard7.png
 ├── Dashboard8.png
 ├── Dashboard9.png
-└── Datasets/
-    └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+└── WA_Fn-UseC_-Telco-Customer-Churn.csv
 
 ```
 
